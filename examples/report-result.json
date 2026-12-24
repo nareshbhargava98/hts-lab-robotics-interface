@@ -1,0 +1,11 @@
+{
+  "project": "hts-lab-robotics-interface",
+  "sources": [
+    "data/plate_map.csv",
+    "data/plate_readings.csv"
+  ],
+  "status": "Human review required",
+  "count": 1536,
+  "denominator": 1536,
+  "percent": 100.0
+}

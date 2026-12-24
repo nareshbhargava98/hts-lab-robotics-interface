@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "project": "hts-lab-robotics-interface",
+  "agent": "Laboratory data provenance agent",
+  "question": "Review metadata for a fictional laboratory data handoff.",
+  "dataset": "Bundled synthetic example",
+  "records_reviewed": 2,
+  "records_with_missing_metadata": 1,
+  "findings": [
+    {
+      "record_id": "SYN-02",
+      "missing_fields": [
+        "plate_map_version"
+      ]
+    }
+  ],
+  "status": "Human review required",
+  "disclaimer": "Metadata completeness only; not scientific, clinical, or regulatory evidence."
+}

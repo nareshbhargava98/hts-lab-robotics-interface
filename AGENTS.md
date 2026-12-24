@@ -120,3 +120,15 @@ Every analysis response contains, in order:
 Machine-readable output uses the JSON produced by
 `htslab.pipeline.write_report_json`, so downstream tooling never has to parse
 the human-readable text.
+
+<!-- review-case -->
+## Synthetic review pair
+
+The [record reviewer](agents/showcase_agent.py) identifies missing fields. The [handoff checker](agents/handoff.py) rejects changed IDs, findings or review status. Follow the [case skill](skills/review-plate-map-version/SKILL.md) from the project root. Neither agent needs credentials or a network connection.
+
+<!-- report-review -->
+## Report review
+
+[Can the two exports be joined?](SHOWCASE.md) · [Skill](skills/check-report/SKILL.md) · [Offline reviewer](agents/report.py)
+
+A matching key does not establish measurement quality.

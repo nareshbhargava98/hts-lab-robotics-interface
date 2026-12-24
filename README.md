@@ -1,4 +1,22 @@
-# hts-lab-robotics-interface
+# Lab informatics | Can the two exports be joined?
+
+Check for duplicate identifiers, then compare plate and well keys across files.
+
+[![Map entries: 1,536 · Matching keys: 1,536](media/review.gif)](media/showcase.mp4)
+
+**1,536 ÷ 1,536 × 100 = 100%** · Map entries: 1,536 · Matching keys: 1,536
+
+The two files agree on identifiers. This removes one source of ambiguity before someone reads the report. A matching key does not establish measurement quality.
+
+[See the calculation](SHOWCASE.md) · [Source figures](examples/report-input.json) · [Result](examples/report-result.json) · [HD video](media/showcase.mp4) · [Still image](media/showcase-poster.png)
+
+Run `python -m agents.report` locally or [check an answer from Claude or ChatGPT](SHOWCASE.md#check-a-claude-or-chatgpt-answer).
+[Agents](AGENTS.md) · [Skill library](SKILLS.md) · [Report skill](skills/check-report/SKILL.md)
+
+Synthetic project example or software check. The 3D artwork is illustrative. Research and education only.
+
+## Original toolkit: hts-lab-robotics-interface
+<!-- review-end -->
 
 ![Python](https://img.shields.io/badge/python-3.11%2B-blue)
 ![License](https://img.shields.io/badge/license-MIT-green)
@@ -278,3 +296,9 @@ statistical decisions in early drug discovery explicit and reproducible.
 
 GitHub: [nareshbhargava98](https://github.com/nareshbhargava98) -
 nareshbhargava98@gmail.com
+
+
+<!-- agent-showcase -->
+## Synthetic agent showcase
+
+See [SHOWCASE.md](SHOWCASE.md) for the source-linked report, animated walkthrough, and [SKILLS.md](SKILLS.md) index. The example is synthetic and not validated for clinical or regulatory use.

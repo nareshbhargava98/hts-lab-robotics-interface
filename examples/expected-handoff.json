@@ -1,0 +1,12 @@
+{
+  "project": "hts-lab-robotics-interface",
+  "findings": [
+    {
+      "record_id": "SYN-02",
+      "missing_fields": [
+        "plate_map_version"
+      ]
+    }
+  ],
+  "status": "Human review required"
+}

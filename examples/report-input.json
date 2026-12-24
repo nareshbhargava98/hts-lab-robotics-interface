@@ -1,0 +1,17 @@
+{
+  "project": "hts-lab-robotics-interface",
+  "domain": "Lab informatics",
+  "title": "Can the two exports be joined?",
+  "baseline": "Map entries",
+  "observed": "Matching keys",
+  "total": 1536,
+  "value": 1536,
+  "method": "Check for duplicate identifiers, then compare plate and well keys across files.",
+  "interpretation": "The two files agree on identifiers. This removes one source of ambiguity before someone reads the report.",
+  "limitation": "A matching key does not establish measurement quality.",
+  "sources": [
+    "data/plate_map.csv",
+    "data/plate_readings.csv"
+  ],
+  "dataset": "Synthetic project data or software checks"
+}

@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "synthetic": true,
+  "project": "hts-lab-robotics-interface",
+  "question": "Review metadata for a fictional laboratory data handoff.",
+  "required_fields": [
+    "source",
+    "review_note",
+    "plate_map_version"
+  ],
+  "records": [
+    {
+      "id": "SYN-01",
+      "metadata": {
+        "source": "Fabricated training record",
+        "review_note": "Illustrative example",
+        "plate_map_version": "Documented in the example"
+      }
+    },
+    {
+      "id": "SYN-02",
+      "metadata": {
+        "source": "Fabricated training record",
+        "review_note": "Illustrative example",
+        "plate_map_version": null
+      }
+    }
+  ]
+}

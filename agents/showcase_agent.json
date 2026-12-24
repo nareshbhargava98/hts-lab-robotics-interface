@@ -1,0 +1,9 @@
+{
+  "schema_version": 1,
+  "name": "Laboratory data provenance agent",
+  "project": "hts-lab-robotics-interface",
+  "mode": "deterministic_local",
+  "input": "examples/evidence_case.json",
+  "skill": "skills/evidence-handoff-review.md",
+  "requires_human_review": true
+}
